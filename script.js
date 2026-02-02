@@ -25,7 +25,7 @@ async function getWeather() {
         console.log("Fetching from server for city:", city);
 
         const response = await fetch(
-            `http://localhost:8000/connection.php?q=${encodeURIComponent(city)}`
+            `connection.php?q=${encodeURIComponent(city)}`
         );
 
         console.log("Response status:", response.status);
