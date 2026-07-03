@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard - Prototype 1</title>
+    <!-- Google Fonts for Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="../../src/css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="weather-card">
+            
+            <div class="header">
+                <h1>🌤️ Weather Dashboard</h1>
+                <p>Prototype 1 - Client-Side Architecture</p>
+            </div>
+
+            <!-- Search Area -->
+            <div class="search-box">
+                <input type="text" id="cityInput" placeholder="Enter city name..." autocomplete="off">
+                <button id="searchBtn" title="Search Weather">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Loader Indicator -->
+            <div id="loader" class="loader"></div>
+
+            <!-- Error Display -->
+            <div id="errorCard" class="error-card"></div>
+
+            <!-- Weather Details Display -->
+            <div id="weatherInfo" class="weather-info">
+                <h2 id="cityName" class="city-name">--</h2>
+                <div id="weatherDesc" class="weather-desc">--</div>
+                
+                <div class="temp-display">
+                    <span id="tempValue">--</span><span>°C</span>
+                </div>
+
+                <div class="details-grid">
+                    <div class="detail-card">
+                        <span class="detail-icon">💧</span>
+                        <span class="detail-label">Humidity</span>
+                        <span id="humidityValue" class="detail-value">-- %</span>
+                    </div>
+                    <div class="detail-card">
+                        <span class="detail-icon">💨</span>
+                        <span class="detail-label">Wind Speed</span>
+                        <span id="windValue" class="detail-value">-- m/s</span>
+                    </div>
+                    <div class="detail-card full-width">
+                        <div style="display: flex; flex-direction: column; align-items: center;">
+                            <span class="detail-icon">🌡️</span>
+                            <span class="detail-label">Pressure</span>
+                            <span id="pressureValue" class="detail-value">-- hPa</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Link to external JS -->
+    <script src="../../src/js/prototype1.js"></script>
+</body>
+</html>
